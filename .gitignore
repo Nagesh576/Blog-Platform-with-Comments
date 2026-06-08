@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Local DB Data
+mongodb_data/
+
+# Environment configs & secrets
+.env
+backend/.env
+
+# Build outputs
+dist/
+build/
+backend/dist/
+frontend/dist/
+
+# System files & Logs
+*.log
+.DS_Store
+.eslintcache
